@@ -320,6 +320,18 @@ header {
     fill: #0d0d0d;
 }
 
+
+.social-btn span {
+    color: var(--green);
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1;
+    transition: color 0.3s;
+}
+.social-btn:hover span {
+    color: #0d0d0d;
+}
+
 /* ==================================================
    RESPONSIVIDADE
 ================================================== */
